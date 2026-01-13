@@ -8,11 +8,11 @@ The system uses state-of-the-art transformer models:
 - **TTS**: Microsoft SpeechT5 (Unified-Modal Transformer) + HiFi-GAN Vocoder
 
 ## 🚀 Key Capabilities
-- **Robust Audio Processing**: Custom preprocessing pipeline for resampling, normalization, and silence trimming.
+- **Robust Audio Processing**: Custom preprocessing pipeline for resampling, normalization and silence trimming.
 - **End-to-End TTS**: Text-to-Waveform generation with multi-speaker support.
 - **Offline ASR**: High-accuracy transcription using Whisper.
 - **Real-Time Streaming**: Simulated chunk-based streaming architecture via WebSockets.
-- **Evaluation**: Tools for measuring Real-Time Factor (RTF), Word Error Rate (WER), and Character Error Rate (CER).
+- **Evaluation**: Tools for measuring Real-Time Factor (RTF), Word Error Rate (WER) and Character Error Rate (CER).
 
 ---
 
@@ -21,9 +21,9 @@ The system uses state-of-the-art transformer models:
 | Directory | Description |
 |-----------|-------------|
 | `stt/` | Speech-to-Text inference logic (Whisper) and pipelines. |
-| `tts/` | Text-to-Speech models, vocoders, and generation pipelines. |
+| `tts/` | Text-to-Speech models, vocoders and generation pipelines. |
 | `streaming/` | WebSocket server and audio chunking utilities for real-time demos. |
-| `audio_processing/` | Core utilities for loading, resampling, feature extraction, and visualization. |
+| `audio_processing/` | Core utilities for loading, resampling, feature extraction and visualization. |
 | `evaluation/` | Metrics (WER/CER) and latency measurement tools. |
 | `datasets/` | Sample inputs for testing. |
 | `outputs/` | Generated artifacts (audio, text, plots) ready for inspection. |
@@ -35,7 +35,7 @@ The system uses state-of-the-art transformer models:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/Speech-Technologies-STT-TTS.git
+   git clone https://github.com/F-Karakaya/Speech-Technologies-STT-TTS.git
    cd Speech-Technologies-STT-TTS
    ```
 
@@ -43,7 +43,7 @@ The system uses state-of-the-art transformer models:
    ```bash
    pip install -r requirements.txt
    ```
-   *Note: This project relies on `torch`, `transformers`, `scipy`, and `numpy`.*
+   *Note: This project relies on `torch`, `transformers`, `scipy` and `numpy`.*
 
 ## 📖 Usage
 
