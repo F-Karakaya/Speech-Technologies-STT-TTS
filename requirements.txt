@@ -1,0 +1,12 @@
+torch
+torchaudio
+transformers
+scipy
+numpy
+matplotlib
+librosa
+fastapi
+uvicorn
+websockets
+soundfile
+openai-whisper

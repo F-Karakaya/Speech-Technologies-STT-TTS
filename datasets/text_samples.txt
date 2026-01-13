@@ -1,0 +1,5 @@
+The quick brown fox jumps over the lazy dog.
+Speech synthesis is the artificial production of human speech.
+Artificial intelligence is transforming the world of technology.
+This repository demonstrates a complete speech processing pipeline using Python.
+Deep learning models like Transformers have revolutionized natural language processing.
